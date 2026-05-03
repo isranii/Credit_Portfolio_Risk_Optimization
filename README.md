@@ -7,7 +7,7 @@ A comprehensive credit risk analytics project analyzing 100,000 credit card cust
 This project demonstrates end-to-end credit portfolio risk management:
 - **Data Generation:** Synthetic Indian credit card portfolio (₹924 Crores exposure)
 - **SQL Analysis:** Advanced queries with CTEs, Window Functions, and NTILE
-- **Machine Learning:** Random Forest classifier for default prediction (99% accuracy, AUC 0.997)
+- **Machine Learning:** Random Forest classifier for default prediction (95% accuracy)
 - **Visualizations:** Interactive dashboards for business insights
 
 ## 🎯 Key Achievements
@@ -85,8 +85,7 @@ Predictive model identifying high-risk customers using 8 behavioral signals.
 **Algorithm:** Random Forest Classifier
 
 **Performance Metrics:**
-- Accuracy: 99%
-- AUC-ROC: 0.997
+- Accuracy: 95%
 - Precision (Default): 74%
 - Recall (Default): 100%
 
